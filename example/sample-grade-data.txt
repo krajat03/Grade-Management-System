@@ -1,0 +1,40 @@
+Sample Grade Data – Grade Management System
+-------------------------------------------
+
+Student 1
+Name       : Rohit
+Mathematics: 90
+Science    : 85
+English    : 88
+History    : 92
+Computer   : 95
+
+Expected Output:
+Average    : 90.00
+Grade      : A+
+
+
+Student 2
+Name       : Amit
+Mathematics: 70
+Science    : 65
+English    : 72
+History    : 68
+Computer   : 75
+
+Expected Output:
+Average    : 70.00
+Grade      : B
+
+
+Student 3
+Name       : Neha
+Mathematics: 95
+Science    : 96
+English    : 94
+History    : 93
+Computer   : 97
+
+Expected Output:
+Average    : 95.00
+Grade      : A+

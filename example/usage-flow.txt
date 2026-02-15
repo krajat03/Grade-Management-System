@@ -1,0 +1,6 @@
+1. Run the application
+2. Select option 1 to add student marks
+3. Enter student name and subject marks
+4. Select option 2 to view all students
+5. Select option 5 to generate performance report
+6. Select option 6 to exit
